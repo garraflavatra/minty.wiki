@@ -1,0 +1,1 @@
+Thanks for reading! If you use Minty, feel free to append your app to [[this list|Used by]]!
