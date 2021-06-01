@@ -1,0 +1,3 @@
+This is a list of websites that use Minty. Feel free to add (append) them!
+
+* ...
